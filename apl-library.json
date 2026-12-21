@@ -1,0 +1,20 @@
+{
+  "name": "cripser",
+  "package": "cripser",
+  "version": "1.0.0",
+  "title": "مكتبة cripser للغة APL",
+  "description": "مكتبة cripser للغة APL. كلمات عربية للغة APL تلف حزمة cripser.",
+  "entry": "cripser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cripser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cripser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cripser"
+}
